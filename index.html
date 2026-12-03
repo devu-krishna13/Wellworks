@@ -149,11 +149,11 @@
 
     /* ── Piping Preloader Overlay (wellworksuae.com) ── */
     :root {
-      --loader-base: #062542;
-      --loader-dark: #0B1F38;
-      --loader-deep: #062542;
-      --loader-accent: #DCA32D;
-      --loader-highlight: #F5BD50;
+      --loader-base: #082471;
+      --loader-dark: #0C2245;
+      --loader-deep: #051647;
+      --loader-accent: #E04C41;
+      --loader-highlight: #F96156;
       --loader-text: #FFFFFF;
     }
     body.ww-page-loading {
@@ -169,8 +169,8 @@
       justify-content: center;
       gap: 20px;
       background:
-        radial-gradient(circle at 50% 45%, rgba(245, 189, 80, 0.16), transparent 60%),
-        linear-gradient(160deg, #0B1F38 0%, var(--loader-deep) 100%);
+        radial-gradient(circle at 50% 45%, rgba(249, 97, 86, 0.18), transparent 60%),
+        linear-gradient(160deg, #0C2245 0%, #051647 100%);
       transition: opacity 0.3s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.3s ease;
     }
     #ww-pipe-loader.is-hidden {
@@ -269,39 +269,39 @@
       <svg class="ww-pipe-svg" viewBox="0 0 190 120" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <linearGradient id="hPipeGrad" x1="0" y1="52" x2="0" y2="72" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#F5BD50" />
-            <stop offset="45%" stop-color="#0B1F38" />
-            <stop offset="100%" stop-color="#062542" />
+            <stop offset="0%" stop-color="#F96156" />
+            <stop offset="45%" stop-color="#0C2245" />
+            <stop offset="100%" stop-color="#082471" />
           </linearGradient>
           <linearGradient id="vPipeGrad" x1="85" y1="0" x2="105" y2="0" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#F5BD50" />
-            <stop offset="50%" stop-color="#0B1F38" />
-            <stop offset="100%" stop-color="#062542" />
+            <stop offset="0%" stop-color="#F96156" />
+            <stop offset="50%" stop-color="#0C2245" />
+            <stop offset="100%" stop-color="#082471" />
           </linearGradient>
         </defs>
 
         <!-- Left Horizontal Pipe + Flange -->
         <g class="pipe-left-group">
-          <rect x="10" y="54" width="66" height="16" rx="3" fill="url(#hPipeGrad)" stroke="#F5BD50" stroke-opacity="0.35" />
-          <rect x="70" y="49" width="8" height="26" rx="2" fill="#DCA32D" stroke="#FFFFFF" stroke-opacity="0.5" />
+          <rect x="10" y="54" width="66" height="16" rx="3" fill="url(#hPipeGrad)" stroke="#F96156" stroke-opacity="0.4" />
+          <rect x="70" y="49" width="8" height="26" rx="2" fill="#F96156" stroke="#FFFFFF" stroke-opacity="0.5" />
         </g>
 
         <!-- Right Horizontal Pipe + Flange -->
         <g class="pipe-right-group">
-          <rect x="114" y="54" width="66" height="16" rx="3" fill="url(#hPipeGrad)" stroke="#F5BD50" stroke-opacity="0.35" />
-          <rect x="112" y="49" width="8" height="26" rx="2" fill="#DCA32D" stroke="#FFFFFF" stroke-opacity="0.5" />
+          <rect x="114" y="54" width="66" height="16" rx="3" fill="url(#hPipeGrad)" stroke="#F96156" stroke-opacity="0.4" />
+          <rect x="112" y="49" width="8" height="26" rx="2" fill="#F96156" stroke="#FFFFFF" stroke-opacity="0.5" />
         </g>
 
         <!-- Top Vertical Riser Pipe + Flange -->
         <g class="pipe-top-group">
-          <rect x="87" y="8" width="16" height="36" rx="3" fill="url(#vPipeGrad)" stroke="#F5BD50" stroke-opacity="0.35" />
-          <rect x="82" y="39" width="26" height="8" rx="2" fill="#DCA32D" stroke="#FFFFFF" stroke-opacity="0.5" />
+          <rect x="87" y="8" width="16" height="36" rx="3" fill="url(#vPipeGrad)" stroke="#F96156" stroke-opacity="0.4" />
+          <rect x="82" y="39" width="26" height="8" rx="2" fill="#F96156" stroke="#FFFFFF" stroke-opacity="0.5" />
         </g>
 
         <!-- Center Tee / Junction & Flow Pulse -->
         <g class="pipe-joint-glow">
-          <circle cx="95" cy="62" r="14" fill="#062542" stroke="#F5BD50" stroke-width="2" />
-          <circle cx="95" cy="62" r="6" fill="#F5BD50" />
+          <circle cx="95" cy="62" r="14" fill="#0C2245" stroke="#F96156" stroke-width="2" />
+          <circle cx="95" cy="62" r="6" fill="#F96156" />
         </g>
 
         <!-- Subtle Flow Indicator Line -->
