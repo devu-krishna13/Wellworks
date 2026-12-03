@@ -382,18 +382,22 @@
   </header>
 
   <!-- ============================================================
-       HERO SECTION (YouTube Background Video + Navy Overlay + 4-Pillar Strip)
+       HERO SECTION (Background Video + Navy Overlay + 4-Pillar Strip)
   ============================================================ -->
   <section class="relative bg-navy text-white overflow-hidden">
-    <!-- Instant Poster Fallback + YouTube Background Video -->
+    <!-- Background Video -->
     <div class="absolute inset-0 overflow-hidden pointer-events-none">
-      <img src="assets/images/wellworks-insight-2.jpg" alt="" class="w-full h-full object-cover opacity-50 z-0" />
-      <iframe
-        class="hero-video-iframe opacity-100 z-[1]"
-        src="https://www.youtube-nocookie.com/embed/PotxwiHtTc0?autoplay=1&mute=1&loop=1&playlist=PotxwiHtTc0&controls=0&rel=0&playsinline=1&modestbranding=1&iv_load_policy=3"
-        title="Industrial Refinery Aerial Background Video"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-      ></iframe>
+      <video
+        class="w-full h-full object-cover object-center relative z-[1]"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        poster="assets/images/wellworks-insight-2.jpg"
+      >
+        <source src="assets/video/hero.m4v" type="video/mp4" />
+      </video>
       <div class="absolute inset-0 z-[2] bg-gradient-to-r from-[#051647]/90 via-[#082471]/60 to-[#082471]/25"></div>
       <div class="absolute inset-0 z-[2] hero-grid-bg"></div>
     </div>
