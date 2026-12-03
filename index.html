@@ -81,6 +81,63 @@
       transform: translateX(-50%) translateY(0);
       pointer-events: auto;
     }
+
+    /* Manchester-style subtle Ken Burns hero zoom */
+    @keyframes heroZoom {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.08); }
+    }
+    .hero-ken-burns {
+      animation: heroZoom 18s ease-in-out infinite alternate;
+    }
+
+    /* Hero entrance */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .hero-anim-1 { animation: fadeInUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .hero-anim-2 { animation: fadeInUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both; }
+    .hero-anim-3 { animation: fadeInUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both; }
+    .hero-anim-4 { animation: fadeInUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.36s both; }
+    .hero-anim-5 { animation: fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both; }
+
+    /* Scroll reveal transitions */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    [data-reveal="left"] {
+      transform: translateX(-28px);
+    }
+    [data-reveal="right"] {
+      transform: translateX(28px);
+    }
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: translate(0, 0);
+    }
+
+    /* Respect reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .hero-ken-burns,
+      .hero-anim-1, .hero-anim-2, .hero-anim-3, .hero-anim-4, .hero-anim-5 {
+        animation: none !important;
+      }
+      [data-reveal] {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
   </style>
 </head>
 <body class="bg-white text-ink antialiased overflow-x-hidden">
@@ -238,41 +295,41 @@
   <section class="relative bg-navy text-white overflow-hidden">
     <!-- Background Image + Architectural Grid -->
     <div class="absolute inset-0 hero-grid-bg pointer-events-none"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-full lg:w-7/12 opacity-35 lg:opacity-45 pointer-events-none">
-      <img src="assets/images/pipe1.avif" alt="Oil and gas industrial pipelines" class="w-full h-full object-cover object-center" />
+    <div class="absolute right-0 top-0 bottom-0 w-full lg:w-7/12 opacity-35 lg:opacity-45 pointer-events-none overflow-hidden">
+      <img src="assets/images/pipe1.avif" alt="Oil and gas industrial pipelines" class="w-full h-full object-cover object-center hero-ken-burns" />
       <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/85 to-navy/30"></div>
     </div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-16 pb-12 lg:pt-24 lg:pb-16">
       <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-3 mb-6">
+        <div class="inline-flex items-center gap-3 mb-6 hero-anim-1">
           <span class="w-10 h-0.5 bg-coral"></span>
           <span class="text-xs font-bold uppercase tracking-[0.25em] text-coral">
             PAN India B2B &amp; B2C Supply &middot; Noida, UP
           </span>
         </div>
 
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.08] tracking-tight">
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.08] tracking-tight hero-anim-2">
           India&rsquo;s Premier<br />
           <span class="font-italic-accent font-semibold text-coral">Oil &amp; Gas</span>
           Pipes &amp; Valves Supplier
         </h1>
 
-        <p class="mt-6 text-base sm:text-lg text-white/80 leading-relaxed max-w-2xl">
+        <p class="mt-6 text-base sm:text-lg text-white/80 leading-relaxed max-w-2xl hero-anim-3">
           <strong class="text-white">API 5L Seamless Pipes &middot; ASME Flanges &middot; Industrial Valves</strong> &amp; Pipeline Fittings for Refineries, Petrochemical Plants &amp; Infrastructure Projects across India. Certified. Reliable. On-Time.
         </p>
 
-        <div class="mt-8 flex flex-wrap items-center gap-4">
-          <a href="#rfq" class="px-7 py-4 rounded bg-coral hover:bg-coral-hover text-white text-xs font-extrabold uppercase tracking-widest transition shadow-lg shadow-coral/25">
+        <div class="mt-8 flex flex-wrap items-center gap-4 hero-anim-4">
+          <a href="#rfq" class="px-7 py-4 rounded bg-coral hover:bg-coral-hover text-white text-xs font-extrabold uppercase tracking-widest transition shadow-lg shadow-coral/25 hover:-translate-y-0.5">
             Request Free Quote
           </a>
-          <a href="#products" class="px-7 py-4 rounded border border-white/35 hover:border-coral hover:text-coral text-white text-xs font-extrabold uppercase tracking-widest transition">
+          <a href="#products" class="px-7 py-4 rounded border border-white/35 hover:border-coral hover:text-coral text-white text-xs font-extrabold uppercase tracking-widest transition hover:-translate-y-0.5">
             Browse Product Range &rarr;
           </a>
         </div>
 
         <!-- Certification Pills -->
-        <div class="mt-10 flex flex-wrap gap-3">
+        <div class="mt-10 flex flex-wrap gap-3 hero-anim-4">
           <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded bg-white/5 border border-white/15 text-xs font-bold uppercase tracking-wider text-white/90">
             <span class="w-2 h-2 rounded-full bg-coral"></span> API 5L Certified
           </span>
@@ -289,7 +346,7 @@
       </div>
 
       <!-- Manchester-Style 4-Pillar Bottom Strip inside Hero -->
-      <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/15 rounded-lg overflow-hidden border border-white/15">
+      <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/15 rounded-lg overflow-hidden border border-white/15 hero-anim-5">
         <a href="#products" class="bg-navy-dark/80 hover:bg-coral p-6 transition-colors group">
           <span class="text-xs font-bold uppercase tracking-widest text-coral group-hover:text-white/90">01 / Piping</span>
           <h2 class="mt-2 text-lg font-extrabold uppercase leading-snug text-white">
@@ -672,21 +729,21 @@
       </div>
 
       <!-- Manchester-Style 4-Stat Counter Band -->
-      <div class="mt-20 pt-14 border-t border-white/15 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+      <div class="mt-20 pt-14 border-t border-white/15 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center" data-reveal="up">
         <div>
-          <span class="block text-4xl sm:text-5xl font-extrabold text-coral">50<sup class="text-2xl">+</sup></span>
+          <span class="block text-4xl sm:text-5xl font-extrabold text-coral"><span class="stat-counter" data-target="50">50</span><sup class="text-2xl">+</sup></span>
           <span class="block mt-2 text-xs font-bold uppercase tracking-widest text-white/80">Happy Clients</span>
         </div>
         <div>
-          <span class="block text-4xl sm:text-5xl font-extrabold text-coral">1K<sup class="text-2xl">+</sup></span>
+          <span class="block text-4xl sm:text-5xl font-extrabold text-coral"><span class="stat-counter" data-target="1000" data-format="k">1K</span><sup class="text-2xl">+</sup></span>
           <span class="block mt-2 text-xs font-bold uppercase tracking-widest text-white/80">Projects Delivered</span>
         </div>
         <div>
-          <span class="block text-4xl sm:text-5xl font-extrabold text-coral">10<sup class="text-2xl">+</sup></span>
+          <span class="block text-4xl sm:text-5xl font-extrabold text-coral"><span class="stat-counter" data-target="10">10</span><sup class="text-2xl">+</sup></span>
           <span class="block mt-2 text-xs font-bold uppercase tracking-widest text-white/80">Years Industry Experience</span>
         </div>
         <div>
-          <span class="block text-4xl sm:text-5xl font-extrabold text-coral">100<sup class="text-2xl">%</sup></span>
+          <span class="block text-4xl sm:text-5xl font-extrabold text-coral"><span class="stat-counter" data-target="100">100</span><sup class="text-2xl">%</sup></span>
           <span class="block mt-2 text-xs font-bold uppercase tracking-widest text-white/80">Quality Assurance</span>
         </div>
       </div>
@@ -942,8 +999,13 @@
     </div>
   </footer>
 
+  <!-- Back to Top Button -->
+  <button id="backToTop" type="button" aria-label="Back to top" class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-coral hover:bg-coral-hover text-white shadow-lg flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-300">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+  </button>
+
   <!-- ============================================================
-       INTERACTIVE SCRIPTS (Nav, Mobile Drawer, Forms)
+       INTERACTIVE SCRIPTS (Nav, Mobile Drawer, Scroll Reveal, Counters, Forms)
   ============================================================ -->
   <script>
     (function () {
@@ -953,6 +1015,7 @@
       var prodBtn = document.getElementById('mobileProductsBtn');
       var prodPanel = document.getElementById('mobileProductsPanel');
       var prodChevron = document.getElementById('mobileProductsChevron');
+      var backToTop = document.getElementById('backToTop');
 
       window.addEventListener('scroll', function () {
         if (window.scrollY > 30) {
@@ -960,7 +1023,90 @@
         } else {
           nav.classList.remove('shadow-lg');
         }
+        if (backToTop) {
+          if (window.scrollY > 400) {
+            backToTop.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-3');
+          } else {
+            backToTop.classList.add('opacity-0', 'pointer-events-none', 'translate-y-3');
+          }
+        }
       }, { passive: true });
+
+      if (backToTop) {
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      /* ── Auto-tag sections & cards for Manchester-style scroll reveal ── */
+      var revealTargets = document.querySelectorAll(
+        '#products article, #industries article, #testimonials article, #insights a, #about .lg\\:col-span-5, #about .lg\\:col-span-7, #why-petropipe .lg\\:col-span-7, #rfq'
+      );
+      revealTargets.forEach(function (el, idx) {
+        if (!el.hasAttribute('data-reveal')) {
+          if (el.closest('#about') && el.classList.contains('lg:col-span-5')) {
+            el.setAttribute('data-reveal', 'left');
+          } else if (el.closest('#about') && el.classList.contains('lg:col-span-7')) {
+            el.setAttribute('data-reveal', 'right');
+          } else {
+            el.setAttribute('data-reveal', 'up');
+            el.style.transitionDelay = ((idx % 3) * 90) + 'ms';
+          }
+        }
+      });
+
+      if ('IntersectionObserver' in window) {
+        var revealObs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('[data-reveal]').forEach(function (el) {
+          revealObs.observe(el);
+        });
+
+        /* ── Animated Stat Counters ── */
+        var counterObs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            var el = entry.target;
+            var target = parseInt(el.getAttribute('data-target'), 10);
+            var format = el.getAttribute('data-format');
+            var duration = 1400;
+            var start = null;
+            function step(ts) {
+              if (!start) start = ts;
+              var progress = Math.min((ts - start) / duration, 1);
+              var eased = 1 - Math.pow(1 - progress, 3);
+              var val = Math.round(eased * target);
+              if (format === 'k' && val >= 1000) {
+                el.textContent = '1K';
+              } else {
+                el.textContent = val;
+              }
+              if (progress < 1) {
+                requestAnimationFrame(step);
+              } else {
+                el.textContent = format === 'k' ? '1K' : target;
+              }
+            }
+            requestAnimationFrame(step);
+            counterObs.unobserve(el);
+          });
+        }, { threshold: 0.4 });
+
+        document.querySelectorAll('.stat-counter').forEach(function (el) {
+          counterObs.observe(el);
+        });
+      } else {
+        document.querySelectorAll('[data-reveal]').forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
 
       if (mobileBtn && mobileMenu) {
         mobileBtn.addEventListener('click', function () {
