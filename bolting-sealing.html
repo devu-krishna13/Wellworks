@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bolting &amp; Sealing | Wellworks — Industrial Piping &amp; Valve Supplier</title>
+  <meta name="description" content="ASME B16.20 spiral-wound gaskets, RTJ gaskets, ASTM A193 B7/B8 stud bolts, heavy hex nuts, and certified PPE from Wellworks." />
+  <link rel="icon" href="assets/images/favicon.jpg" sizes="32x32" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600;1,700&family=Sen:wght@400;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#082471', dark: '#051647', light: '#314989' },
+            coral: { DEFAULT: '#F96156', hover: '#E04C41', soft: '#FFF0EE' },
+            ink: '#333344',
+            muted: '#6B7280',
+            surface: { DEFAULT: '#ECECF2', light: '#F7F7FA' },
+          },
+          fontFamily: {
+            sans: ['Sen', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          boxShadow: {
+            card: '0 10px 35px -5px rgba(8, 36, 113, 0.08)',
+            'card-hover': '0 20px 45px -10px rgba(8, 36, 113, 0.16)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Sen', sans-serif;
+      font-size: 14px;
+      line-height: 26px;
+      font-weight: 400;
+      color: #333344;
+    }
+    .font-italic-accent, h1 em, h2 em, h3 em, h4 em {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+    }
+    .hero-grid-bg {
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 56px 56px;
+    }
+    .cta-stripes {
+      background-image: repeating-linear-gradient(-45deg, rgba(255,255,255,0.08) 0, rgba(255,255,255,0.08) 1px, transparent 1px, transparent 14px);
+    }
+    .mega-parent:hover .mega-dropdown,
+    .mega-parent:focus-within .mega-dropdown {
+      opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto;
+    }
+    [data-reveal] {
+      opacity: 0; transform: translateY(26px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    [data-reveal].is-visible { opacity: 1; transform: translate(0, 0); }
+    @media (prefers-reduced-motion: reduce) {
+      [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-white text-ink antialiased overflow-x-hidden">
+
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-navy-dark text-white text-xs py-2.5 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-1 text-white/85">
+        <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-coral"></span>Rapid Site Dispatch</span>
+        <span class="hidden sm:inline text-white/30">|</span>
+        <span>API &amp; ASME Certified Products</span>
+        <span class="hidden md:inline text-white/30">|</span>
+        <span class="hidden md:inline">Rapid Turnaround Fulfillment</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="mailto:sales@wellworks.example" class="hidden sm:inline-flex items-center gap-1.5 text-white/85 hover:text-coral transition">sales@wellworks.example</a>
+        <a href="tel:+917247888630" class="font-bold text-white hover:text-coral transition">+91-7247888630</a>
+        <a href="contact.html" class="text-coral font-bold uppercase tracking-wider hover:underline">Request Quote &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="mainNav" class="sticky top-0 z-50 bg-[#0C2245] border-b border-white/10 transition-shadow duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex items-center shrink-0" aria-label="Wellworks Home">
+        <img src="assets/images/logo.png" alt="Wellworks" class="h-11 sm:h-12 w-auto object-contain" />
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Main navigation">
+        <a href="index.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Home</a>
+        <a href="about.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">About Us</a>
+        <div class="relative mega-parent">
+          <button type="button" class="px-4 py-7 text-sm font-bold uppercase tracking-wider text-coral transition inline-flex items-center gap-1.5" aria-haspopup="true" aria-expanded="false">
+            Products
+            <svg class="w-3.5 h-3.5 text-coral" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="mega-dropdown opacity-0 invisible pointer-events-none translate-y-2 transition-all duration-200 absolute left-1/2 -translate-x-1/2 top-full w-[780px] bg-white border border-surface border-t-4 border-t-coral rounded-b-xl shadow-2xl overflow-hidden z-50">
+            <div class="bg-surface-light px-6 py-3.5 border-b border-surface flex items-center justify-between">
+              <span class="text-[14px] leading-[26px] font-bold uppercase tracking-wider text-navy">Industrial Piping Catalog</span>
+              <a href="index.html#products" class="text-xs font-bold uppercase tracking-wider text-coral hover:underline">Explore All Products &rarr;</a>
+            </div>
+            <div class="grid grid-cols-3 gap-px bg-surface">
+              <a href="line-pipes.html" class="bg-white p-5 hover:bg-surface-light transition group">
+                <p class="text-sm font-extrabold uppercase text-navy group-hover:text-coral transition">Line Pipes</p>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Carbon, stainless, and alloy steel pipes in seamless, ERW, and LSAW configurations across sc...</p>
+                <span class="inline-block mt-2.5 text-[10px] font-bold uppercase tracking-wider text-coral">Seamless · ERW / SAW · API 5L</span>
+              </a>
+              <a href="forged-flanges.html" class="bg-white p-5 hover:bg-surface-light transition group">
+                <p class="text-sm font-extrabold uppercase text-navy group-hover:text-coral transition">Forged Flanges</p>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Precision-machined weld neck, slip-on, blind, lap joint, and RTJ flanges from ½″ to 48″ in C...</p>
+                <span class="inline-block mt-2.5 text-[10px] font-bold uppercase tracking-wider text-coral">ASME B16.5 · Class 150–2500 · ASME B16.47</span>
+              </a>
+              <a href="process-valves.html" class="bg-white p-5 hover:bg-surface-light transition group">
+                <p class="text-sm font-extrabold uppercase text-navy group-hover:text-coral transition">Process Valves</p>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Trunnion ball, rising-stem gate, globe, swing check, and triple-offset butterfly valves test...</p>
+                <span class="inline-block mt-2.5 text-[10px] font-bold uppercase tracking-wider text-coral">Ball / Gate · API 600 &amp; 6D · ASME B16.34</span>
+              </a>
+              <a href="butt-weld-fittings.html" class="bg-white p-5 hover:bg-surface-light transition group">
+                <p class="text-sm font-extrabold uppercase text-navy group-hover:text-coral transition">Butt-Weld Fittings</p>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Long-radius elbows, equal and reducing tees, eccentric reducers, caps, and branch olets in b...</p>
+                <span class="inline-block mt-2.5 text-[10px] font-bold uppercase tracking-wider text-coral">ASME B16.9 · BW / SW / THD · ASME B16.11</span>
+              </a>
+              <a href="process-equipment.html" class="bg-white p-5 hover:bg-surface-light transition group">
+                <p class="text-sm font-extrabold uppercase text-navy group-hover:text-coral transition">Process Equipment</p>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Basket strainers, pigging traps, modular skid packages, pressure vessels, and heavy-duty oil...</p>
+                <span class="inline-block mt-2.5 text-[10px] font-bold uppercase tracking-wider text-coral">Skid Packages · Field Rental · ASME Sec VIII</span>
+              </a>
+              <a href="bolting-sealing.html" class="bg-white p-5 hover:bg-surface-light transition group">
+                <p class="text-sm font-extrabold uppercase text-coral transition">Bolting &amp; Sealing</p>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Metallic spiral-wound gaskets, ring-type joints, PTFE-coated B7/2H stud bolts, heavy hex nut...</p>
+                <span class="inline-block mt-2.5 text-[10px] font-bold uppercase tracking-wider text-coral">ASME B16.20 · ASTM A193 · RTJ Gaskets</span>
+              </a>
+            </div>
+            <div class="bg-navy px-6 py-3.5 flex items-center justify-between gap-4">
+              <p class="text-xs text-white/85"><strong class="text-white">Have a project BOM or MTO?</strong> Submit your schedule for a tailored commercial offer.</p>
+              <a href="contact.html" class="px-4 py-2 rounded bg-coral hover:bg-coral-hover text-white text-xs font-bold uppercase tracking-wider transition shrink-0">Request Quote</a>
+            </div>
+          </div>
+        </div>
+        <a href="index.html#industries" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Industries</a>
+        <a href="services.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Services</a>
+        <a href="index.html#insights" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Insights</a>
+        <a href="contact.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="hidden sm:inline-flex items-center gap-2 px-6 py-3 rounded bg-coral hover:bg-coral-hover text-white text-[14px] leading-[26px] font-bold uppercase tracking-wider transition shadow-sm">Get Quote</a>
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded border border-white/20 text-white hover:border-coral hover:text-coral transition" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden bg-[#0C2245] border-t border-white/10">
+      <div class="px-4 py-4 space-y-1">
+        <a href="index.html" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Home</a>
+        <a href="about.html" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">About Us</a>
+        <div>
+          <button id="mobileProductsBtn" type="button" class="w-full flex items-center justify-between px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-coral bg-white/5">
+            <span>Products</span>
+            <svg id="mobileProductsChevron" class="w-4 h-4 transition-transform rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div id="mobileProductsPanel" class="pl-4 mt-1 space-y-1 border-l-2 border-coral ml-3">
+            <a href="line-pipes.html" class="block px-3 py-2 text-xs font-bold uppercase text-white/85 hover:text-coral transition">Line Pipes &mdash; Seamless</a>
+            <a href="forged-flanges.html" class="block px-3 py-2 text-xs font-bold uppercase text-white/85 hover:text-coral transition">Forged Flanges &mdash; ASME B16.5</a>
+            <a href="process-valves.html" class="block px-3 py-2 text-xs font-bold uppercase text-white/85 hover:text-coral transition">Process Valves &mdash; Ball / Gate</a>
+            <a href="butt-weld-fittings.html" class="block px-3 py-2 text-xs font-bold uppercase text-white/85 hover:text-coral transition">Butt-Weld Fittings &mdash; ASME B16.9</a>
+            <a href="process-equipment.html" class="block px-3 py-2 text-xs font-bold uppercase text-white/85 hover:text-coral transition">Process Equipment &mdash; Skid Packages</a>
+            <a href="bolting-sealing.html" class="block px-3 py-2 text-xs font-bold uppercase text-coral hover:text-coral transition">Bolting &amp; Sealing &mdash; ASME B16.20</a>
+          </div>
+        </div>
+        <a href="index.html#industries" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Industries</a>
+        <a href="services.html" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Services</a>
+        <a href="index.html#insights" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Insights</a>
+        <a href="contact.html" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Contact</a>
+        <div class="pt-3 flex flex-col gap-2">
+          <a href="contact.html" class="text-center px-4 py-3 rounded bg-coral text-white text-[14px] leading-[26px] font-bold uppercase tracking-wider">Request Free Quote</a>
+          <a href="tel:+917247888630" class="text-center px-4 py-2.5 rounded border border-white/20 text-white text-xs font-bold">+91-7247888630</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PRODUCT HERO -->
+  <section class="relative bg-navy text-white py-16 lg:py-24 overflow-hidden">
+    <div class="absolute inset-0 hero-grid-bg pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
+      <nav aria-label="Breadcrumb" class="mb-6 text-xs font-bold uppercase tracking-wider text-white/65 flex items-center gap-2">
+        <a href="index.html" class="hover:text-coral transition">Home</a>
+        <span>/</span>
+        <a href="index.html#products" class="hover:text-coral transition">Products</a>
+        <span>/</span>
+        <span class="text-coral">Bolting &amp; Sealing</span>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-3 mb-4">
+            <span class="w-10 h-0.5 bg-coral"></span>
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-coral">Product Category 06 · Bolting &amp; Sealing</span>
+          </div>
+          <h1 class="text-[36px] sm:text-[48px] lg:text-[58px] font-bold leading-[1.08]">
+            High-Integrity <span class="font-italic-accent font-semibold text-coral">Bolting &amp; Sealing</span> for Shutdown Crews
+          </h1>
+          <p class="mt-5 text-white/80 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Metallic spiral-wound gaskets, ring-type joints, PTFE-coated B7/2H stud bolts, heavy hex nuts, and certified PPE for high-pressure flange integrity and shutdown crews.
+          </p>
+
+          <div class="mt-7 flex flex-wrap gap-2.5">
+          <span class="px-3 py-1.5 rounded bg-white/10 border border-white/15 text-xs font-bold uppercase tracking-wider text-white/90">ASME B16.20</span>
+          <span class="px-3 py-1.5 rounded bg-white/10 border border-white/15 text-xs font-bold uppercase tracking-wider text-white/90">ASTM A193</span>
+          <span class="px-3 py-1.5 rounded bg-white/10 border border-white/15 text-xs font-bold uppercase tracking-wider text-white/90">RTJ Gaskets</span>
+          <span class="px-3 py-1.5 rounded bg-white/10 border border-white/15 text-xs font-bold uppercase tracking-wider text-white/90">PTFE Coated</span>
+          </div>
+
+          <div class="mt-9 flex flex-wrap items-center gap-4">
+            <a href="contact.html" class="px-7 py-4 rounded bg-coral hover:bg-coral-hover text-white text-[14px] leading-[26px] font-bold uppercase tracking-wider transition shadow-sm">
+              Request Bolting &amp; Sealing Quote &rarr;
+            </a>
+            <a href="#specs" class="px-7 py-4 rounded border-2 border-white/30 text-white hover:border-coral hover:text-coral text-[14px] leading-[26px] font-bold uppercase tracking-wider transition">
+              Technical Specifications
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl overflow-hidden border border-white/15 bg-navy-dark shadow-2xl">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="assets/images/product-bolting-sealing.jpg" alt="Bolting &amp; Sealing — Wellworks Industrial Supply" class="w-full h-full object-cover" />
+            </div>
+            <div class="px-5 py-3.5 bg-navy-dark/95 border-t border-white/10 flex items-center justify-between gap-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-white/90">Bolting &amp; Sealing</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-coral">ASME B16.20 &middot; Certified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT VARIANTS GRID -->
+  <section class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="inline-block text-xs font-extrabold uppercase tracking-[0.2em] text-coral mb-3">Available Configurations</span>
+          <h2 class="text-[30px] sm:text-[38px] lg:text-[48px] font-bold leading-[1.1] tracking-[0.5px] text-navy">
+            Bolting &amp; Sealing <span class="font-italic-accent font-semibold text-coral">Range</span> &amp; Types
+          </h2>
+        </div>
+        <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3.5 rounded border-2 border-navy text-navy hover:bg-navy hover:text-white text-[14px] leading-[26px] font-bold uppercase tracking-wider transition shrink-0">
+          Submit MTO / BOM &rarr;
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <article class="bg-white border border-surface rounded-xl p-8 shadow-card hover:shadow-card-hover hover:border-coral/40 transition-all duration-200 flex flex-col" data-reveal="up">
+          <div class="w-12 h-12 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-lg mb-6">01</div>
+          <h3 class="text-[22px] leading-[1.25] font-bold text-navy mb-3">Spiral-Wound Metallic Gaskets</h3>
+          <p class="text-sm text-muted leading-relaxed flex-1">SS 304/316L windings with flexible graphite or PTFE filler and inner/outer guide rings.</p>
+          <div class="mt-6 pt-5 border-t border-surface flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-surface-light text-navy text-[11px] font-bold uppercase tracking-wider">ASME B16.20</span>
+            <span class="px-2.5 py-1 rounded bg-coral-soft text-coral text-[11px] font-bold uppercase tracking-wider">Class 150–2500</span>
+          </div>
+        </article>
+        <article class="bg-white border border-surface rounded-xl p-8 shadow-card hover:shadow-card-hover hover:border-coral/40 transition-all duration-200 flex flex-col" data-reveal="up">
+          <div class="w-12 h-12 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-lg mb-6">02</div>
+          <h3 class="text-[22px] leading-[1.25] font-bold text-navy mb-3">Ring-Type Joint (RTJ) Gaskets</h3>
+          <p class="text-sm text-muted leading-relaxed flex-1">Precision-machined R, RX, and BX octagonal and oval soft iron, SS, and Inconel ring gaskets.</p>
+          <div class="mt-6 pt-5 border-t border-surface flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-surface-light text-navy text-[11px] font-bold uppercase tracking-wider">API 6A / B16.20</span>
+            <span class="px-2.5 py-1 rounded bg-coral-soft text-coral text-[11px] font-bold uppercase tracking-wider">Low Hardness</span>
+          </div>
+        </article>
+        <article class="bg-white border border-surface rounded-xl p-8 shadow-card hover:shadow-card-hover hover:border-coral/40 transition-all duration-200 flex flex-col" data-reveal="up">
+          <div class="w-12 h-12 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-lg mb-6">03</div>
+          <h3 class="text-[22px] leading-[1.25] font-bold text-navy mb-3">ASTM A193 Stud Bolts &amp; A194 Nuts</h3>
+          <p class="text-sm text-muted leading-relaxed flex-1">Full-thread stud bolts with two heavy hex nuts in B7/2H, B7M/2HM, L7/4, and B8/B8M grades.</p>
+          <div class="mt-6 pt-5 border-t border-surface flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-surface-light text-navy text-[11px] font-bold uppercase tracking-wider">UNC / 8UN Threads</span>
+            <span class="px-2.5 py-1 rounded bg-coral-soft text-coral text-[11px] font-bold uppercase tracking-wider">½″ to 4″ Dia</span>
+          </div>
+        </article>
+        <article class="bg-white border border-surface rounded-xl p-8 shadow-card hover:shadow-card-hover hover:border-coral/40 transition-all duration-200 flex flex-col" data-reveal="up">
+          <div class="w-12 h-12 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-lg mb-6">04</div>
+          <h3 class="text-[22px] leading-[1.25] font-bold text-navy mb-3">PTFE, Xylan &amp; Hot-Dip Galvanized Coatings</h3>
+          <p class="text-sm text-muted leading-relaxed flex-1">Low-friction fluoropolymer and zinc-nickel coatings preventing galling and offshore corrosion.</p>
+          <div class="mt-6 pt-5 border-t border-surface flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-surface-light text-navy text-[11px] font-bold uppercase tracking-wider">1000+ Hr Salt Spray</span>
+            <span class="px-2.5 py-1 rounded bg-coral-soft text-coral text-[11px] font-bold uppercase tracking-wider">Uniform Torque</span>
+          </div>
+        </article>
+        <article class="bg-white border border-surface rounded-xl p-8 shadow-card hover:shadow-card-hover hover:border-coral/40 transition-all duration-200 flex flex-col" data-reveal="up">
+          <div class="w-12 h-12 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-lg mb-6">05</div>
+          <h3 class="text-[22px] leading-[1.25] font-bold text-navy mb-3">Non-Asbestos &amp; PTFE Sheet Gaskets</h3>
+          <p class="text-sm text-muted leading-relaxed flex-1">CNAf compressed fiber, expanded PTFE, and kamprofile gaskets for chemical and utility flanges.</p>
+          <div class="mt-6 pt-5 border-t border-surface flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-surface-light text-navy text-[11px] font-bold uppercase tracking-wider">ASME B16.21</span>
+            <span class="px-2.5 py-1 rounded bg-coral-soft text-coral text-[11px] font-bold uppercase tracking-wider">Custom Cut</span>
+          </div>
+        </article>
+        <article class="bg-white border border-surface rounded-xl p-8 shadow-card hover:shadow-card-hover hover:border-coral/40 transition-all duration-200 flex flex-col" data-reveal="up">
+          <div class="w-12 h-12 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-lg mb-6">06</div>
+          <h3 class="text-[22px] leading-[1.25] font-bold text-navy mb-3">Flange Isolation Kits &amp; Site PPE</h3>
+          <p class="text-sm text-muted leading-relaxed flex-1">G10/phenolic cathodic isolation gasket kits plus FR coveralls, helmets, and H₂S safety gear.</p>
+          <div class="mt-6 pt-5 border-t border-surface flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-surface-light text-navy text-[11px] font-bold uppercase tracking-wider">Cathodic Protection</span>
+            <span class="px-2.5 py-1 rounded bg-coral-soft text-coral text-[11px] font-bold uppercase tracking-wider">EN / ANSI PPE</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL SPECIFICATIONS & QUALITY ASSURANCE -->
+  <section id="specs" class="py-20 lg:py-24 bg-surface-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-7">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-[0.2em] text-coral mb-3">Engineering Data</span>
+          <h2 class="text-[30px] sm:text-[38px] lg:text-[44px] font-bold leading-[1.12] text-navy mb-8">
+            Technical <span class="font-italic-accent font-semibold text-coral">Specifications</span>
+          </h2>
+          <div class="bg-white border border-surface rounded-xl overflow-hidden shadow-card">
+            <table class="w-full border-collapse">
+              <thead>
+                <tr class="bg-navy text-white">
+                  <th scope="col" class="px-6 py-4 text-left text-xs font-extrabold uppercase tracking-wider">Parameter</th>
+                  <th scope="col" class="px-6 py-4 text-left text-xs font-extrabold uppercase tracking-wider">Standard Supply Range</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="bg-white border-b border-surface last:border-b-0">
+                  <th scope="row" class="px-6 py-4 text-left text-xs font-extrabold uppercase tracking-wider text-navy w-2/5 align-top">Gasket Standards</th>
+                  <td class="px-6 py-4 text-sm text-ink leading-relaxed">ASME B16.20 (Metallic), ASME B16.21 (Non-Metallic), API 6A (RTJ)</td>
+                </tr>
+                <tr class="bg-surface-light border-b border-surface last:border-b-0">
+                  <th scope="row" class="px-6 py-4 text-left text-xs font-extrabold uppercase tracking-wider text-navy w-2/5 align-top">Gasket Size Range</th>
+                  <td class="px-6 py-4 text-sm text-ink leading-relaxed">½″ NB to 60″ NB across Class 150 to 2500 and API 2000–15000 PSI</td>
+                </tr>
+                <tr class="bg-white border-b border-surface last:border-b-0">
+                  <th scope="row" class="px-6 py-4 text-left text-xs font-extrabold uppercase tracking-wider text-navy w-2/5 align-top">Fastener Standards</th>
+                  <td class="px-6 py-4 text-sm text-ink leading-relaxed">ASTM A193 (B7, B7M, B16, B8, B8M), ASTM A320 (L7, L7M), ASTM A194 (2H, 4, 7, 8M)</td>
+                </tr>
+                <tr class="bg-surface-light border-b border-surface last:border-b-0">
+                  <th scope="row" class="px-6 py-4 text-left text-xs font-extrabold uppercase tracking-wider text-navy w-2/5 align-top">Thread Profiles</th>
+                  <td class="px-6 py-4 text-sm text-ink leading-relaxed">ASME B1.1 Coarse (UNC) up to 1″ · 8-Pitch (8UN) for 1⅛″ and above · Metric DIN 976</td>
+                </tr>
+                <tr class="bg-white border-b border-surface last:border-b-0">
+                  <th scope="row" class="px-6 py-4 text-left text-xs font-extrabold uppercase tracking-wider text-navy w-2/5 align-top">Coatings Available</th>
+                  <td class="px-6 py-4 text-sm text-ink leading-relaxed">PTFE / Xylan 1070, Cadmium, Zinc-Nickel, Hot-Dip Galvanized (ASTM A153)</td>
+                </tr>
+                <tr class="bg-surface-light border-b border-surface last:border-b-0">
+                  <th scope="row" class="px-6 py-4 text-left text-xs font-extrabold uppercase tracking-wider text-navy w-2/5 align-top">Gasket Fillers &amp; Rings</th>
+                  <td class="px-6 py-4 text-sm text-ink leading-relaxed">Flexible Graphite, Virgin PTFE, Mica · CS, SS304, SS316L, Monel, Inconel 625</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-[0.2em] text-coral mb-3">Quality &amp; Compliance</span>
+          <h2 class="text-[30px] sm:text-[38px] lg:text-[44px] font-bold leading-[1.12] text-navy mb-8">
+            Testing &amp; <span class="font-italic-accent font-semibold text-coral">MTC</span> Assurance
+          </h2>
+          <div class="space-y-4">
+            <div class="bg-white border border-surface rounded-xl p-6 shadow-card" data-reveal="up">
+              <div class="flex items-start gap-4">
+                <span class="w-9 h-9 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-xs shrink-0">01</span>
+                <div>
+                  <h3 class="text-base font-extrabold text-navy mb-1">Matched Lot Traceability</h3>
+                  <p class="text-sm text-muted leading-relaxed">Stud bolts and nuts supplied as matched, proof-load tested sets with EN 10204 3.1 MTC.</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white border border-surface rounded-xl p-6 shadow-card" data-reveal="up">
+              <div class="flex items-start gap-4">
+                <span class="w-9 h-9 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-xs shrink-0">02</span>
+                <div>
+                  <h3 class="text-base font-extrabold text-navy mb-1">Controlled Hardness RTJs</h3>
+                  <p class="text-sm text-muted leading-relaxed">Brinell hardness verified below flange groove hardness for plastic deformation sealing.</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white border border-surface rounded-xl p-6 shadow-card" data-reveal="up">
+              <div class="flex items-start gap-4">
+                <span class="w-9 h-9 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-xs shrink-0">03</span>
+                <div>
+                  <h3 class="text-base font-extrabold text-navy mb-1">Kit-Packed by Flange Size</h3>
+                  <p class="text-sm text-muted leading-relaxed">Pre-sorted per line number or flange tag for rapid turnaround and shutdown assembly.</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white border border-surface rounded-xl p-6 shadow-card" data-reveal="up">
+              <div class="flex items-start gap-4">
+                <span class="w-9 h-9 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-xs shrink-0">04</span>
+                <div>
+                  <h3 class="text-base font-extrabold text-navy mb-1">Coating Thickness Reports</h3>
+                  <p class="text-sm text-muted leading-relaxed">DFT and salt-spray compliance documentation for marine and coastal projects.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED PRODUCTS -->
+  <section class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="inline-block text-xs font-extrabold uppercase tracking-[0.2em] text-coral mb-2">Explore Catalog</span>
+          <h2 class="text-[28px] sm:text-[36px] font-bold leading-[1.15] text-navy">
+            Other <span class="font-italic-accent font-semibold text-coral">Product</span> Categories
+          </h2>
+        </div>
+        <a href="index.html#products" class="text-xs font-extrabold uppercase tracking-wider text-coral hover:underline">
+          View All on Home &rarr;
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+        <a href="line-pipes.html" class="bg-white border border-surface rounded-xl overflow-hidden shadow-card hover:shadow-card-hover hover:border-coral/40 transition-all duration-200 flex flex-col group" data-reveal="up">
+          <div class="aspect-[16/10] bg-navy-dark overflow-hidden">
+            <img src="assets/images/product-line-pipes.jpg" alt="Line Pipes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-8 h-8 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-xs">01</span>
+              <span class="w-7 h-7 rounded-full border border-surface flex items-center justify-center text-navy group-hover:bg-coral group-hover:text-white group-hover:border-coral transition text-xs">&rarr;</span>
+            </div>
+            <h3 class="text-base font-bold text-navy group-hover:text-coral transition mb-1">Line Pipes</h3>
+            <p class="text-xs text-muted leading-relaxed">Seamless &middot; ERW / SAW</p>
+          </div>
+        </a>
+        <a href="forged-flanges.html" class="bg-white border border-surface rounded-xl overflow-hidden shadow-card hover:shadow-card-hover hover:border-coral/40 transition-all duration-200 flex flex-col group" data-reveal="up">
+          <div class="aspect-[16/10] bg-navy-dark overflow-hidden">
+            <img src="assets/images/product-forged-flanges.jpg" alt="Forged Flanges" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-8 h-8 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-xs">02</span>
+              <span class="w-7 h-7 rounded-full border border-surface flex items-center justify-center text-navy group-hover:bg-coral group-hover:text-white group-hover:border-coral transition text-xs">&rarr;</span>
+            </div>
+            <h3 class="text-base font-bold text-navy group-hover:text-coral transition mb-1">Forged Flanges</h3>
+            <p class="text-xs text-muted leading-relaxed">ASME B16.5 &middot; Class 150–2500</p>
+          </div>
+        </a>
+        <a href="process-valves.html" class="bg-white border border-surface rounded-xl overflow-hidden shadow-card hover:shadow-card-hover hover:border-coral/40 transition-all duration-200 flex flex-col group" data-reveal="up">
+          <div class="aspect-[16/10] bg-navy-dark overflow-hidden">
+            <img src="assets/images/product-process-valves.jpg" alt="Process Valves" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-8 h-8 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-xs">03</span>
+              <span class="w-7 h-7 rounded-full border border-surface flex items-center justify-center text-navy group-hover:bg-coral group-hover:text-white group-hover:border-coral transition text-xs">&rarr;</span>
+            </div>
+            <h3 class="text-base font-bold text-navy group-hover:text-coral transition mb-1">Process Valves</h3>
+            <p class="text-xs text-muted leading-relaxed">Ball / Gate &middot; API 600 &amp; 6D</p>
+          </div>
+        </a>
+        <a href="butt-weld-fittings.html" class="bg-white border border-surface rounded-xl overflow-hidden shadow-card hover:shadow-card-hover hover:border-coral/40 transition-all duration-200 flex flex-col group" data-reveal="up">
+          <div class="aspect-[16/10] bg-navy-dark overflow-hidden">
+            <img src="assets/images/product-butt-weld-fittings.jpg" alt="Butt-Weld Fittings" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-8 h-8 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-xs">04</span>
+              <span class="w-7 h-7 rounded-full border border-surface flex items-center justify-center text-navy group-hover:bg-coral group-hover:text-white group-hover:border-coral transition text-xs">&rarr;</span>
+            </div>
+            <h3 class="text-base font-bold text-navy group-hover:text-coral transition mb-1">Butt-Weld Fittings</h3>
+            <p class="text-xs text-muted leading-relaxed">ASME B16.9 &middot; BW / SW / THD</p>
+          </div>
+        </a>
+        <a href="process-equipment.html" class="bg-white border border-surface rounded-xl overflow-hidden shadow-card hover:shadow-card-hover hover:border-coral/40 transition-all duration-200 flex flex-col group" data-reveal="up">
+          <div class="aspect-[16/10] bg-navy-dark overflow-hidden">
+            <img src="assets/images/product-process-equipment.jpg" alt="Process Equipment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-8 h-8 rounded-lg bg-coral-soft text-coral flex items-center justify-center font-extrabold text-xs">05</span>
+              <span class="w-7 h-7 rounded-full border border-surface flex items-center justify-center text-navy group-hover:bg-coral group-hover:text-white group-hover:border-coral transition text-xs">&rarr;</span>
+            </div>
+            <h3 class="text-base font-bold text-navy group-hover:text-coral transition mb-1">Process Equipment</h3>
+            <p class="text-xs text-muted leading-relaxed">Skid Packages &middot; Field Rental</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="relative py-16 bg-coral text-white overflow-hidden">
+    <div class="absolute inset-0 cta-stripes pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+      <div>
+        <span class="inline-block text-xs font-extrabold uppercase tracking-[0.2em] text-white/90 mb-2">Ready for Dispatch</span>
+        <h2 class="text-3xl sm:text-4xl font-bold leading-tight">
+          Need Bolting &amp; Sealing for Your <span class="font-italic-accent font-semibold">Project</span>?
+        </h2>
+        <p class="mt-2 text-white/90 text-base max-w-xl">
+          Share your line list, pressure class, or MTO and receive a commercial quote with mill test availability within 4 business hours.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-4 shrink-0">
+        <a href="contact.html" class="px-7 py-4 rounded bg-navy hover:bg-navy-dark text-white text-[14px] leading-[26px] font-bold uppercase tracking-wider transition">
+          Request Quote &rarr;
+        </a>
+        <a href="index.html#products" class="px-7 py-4 rounded border-2 border-white text-white hover:bg-white hover:text-coral text-[14px] leading-[26px] font-bold uppercase tracking-wider transition">
+          All Products
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0C2245] text-white pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/15">
+        <div>
+          <a href="index.html" class="inline-flex items-center" aria-label="Wellworks Home">
+            <img src="assets/images/logo.png" alt="Wellworks" class="h-11 w-auto object-contain" />
+          </a>
+          <p class="mt-3 text-sm text-white/70 leading-relaxed">
+            Industrial B2B &amp; B2C supplier of certified line pipes, forged flanges, process valves, and pipeline fittings for critical energy infrastructure.
+          </p>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded border border-coral/40 text-coral text-[10px] font-bold uppercase tracking-wider">API 5L</span>
+            <span class="px-2.5 py-1 rounded border border-coral/40 text-coral text-[10px] font-bold uppercase tracking-wider">ASME B16.5</span>
+            <span class="px-2.5 py-1 rounded border border-coral/40 text-coral text-[10px] font-bold uppercase tracking-wider">IBR</span>
+            <span class="px-2.5 py-1 rounded border border-coral/40 text-coral text-[10px] font-bold uppercase tracking-wider">ISO 9001</span>
+          </div>
+          <ul class="mt-6 space-y-2 text-xs text-white/75">
+            <li><a href="tel:+917247888630" class="hover:text-coral transition">+91-7247888630</a></li>
+            <li><a href="mailto:sales@wellworks.example" class="hover:text-coral transition">sales@wellworks.example</a></li>
+            <li>Mon – Sat: 9:00 AM – 6:30 PM</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-[0.2em] pb-3 mb-4 border-b border-white/15">Products</h4>
+          <ul class="space-y-2.5 text-sm text-white/75">
+            <li><a href="line-pipes.html" class="hover:text-coral transition">Line Pipes</a></li>
+            <li><a href="forged-flanges.html" class="hover:text-coral transition">Forged Flanges</a></li>
+            <li><a href="process-valves.html" class="hover:text-coral transition">Process Valves</a></li>
+            <li><a href="butt-weld-fittings.html" class="hover:text-coral transition">Butt-Weld Fittings</a></li>
+            <li><a href="process-equipment.html" class="hover:text-coral transition">Process Equipment</a></li>
+            <li><a href="bolting-sealing.html" class="text-coral font-bold">Bolting &amp; Sealing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-[0.2em] pb-3 mb-4 border-b border-white/15">Company</h4>
+          <ul class="space-y-2.5 text-sm text-white/75">
+            <li><a href="about.html" class="hover:text-coral transition">About Wellworks</a></li>
+            <li><a href="services.html" class="hover:text-coral transition">Our Services</a></li>
+            <li><a href="index.html#industries" class="hover:text-coral transition">Industries Served</a></li>
+            <li><a href="index.html#insights" class="hover:text-coral transition">Technical Briefs</a></li>
+            <li><a href="contact.html" class="hover:text-coral transition">Request a Quote</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-[0.2em] pb-3 mb-4 border-b border-white/15">Connect With Us</h4>
+          <a href="https://wa.me/917247888630?text=Hi%20Wellworks%2C%20I%20need%20a%20quote%20for%20pipes%2Fvalves." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#25D366] hover:bg-[#1ebe5d] text-navy-dark text-xs font-extrabold uppercase tracking-wider transition">
+            WhatsApp Us Now
+          </a>
+          <h4 class="text-xs font-extrabold uppercase tracking-[0.2em] pb-3 mt-8 mb-4 border-b border-white/15">Standards</h4>
+          <ul class="space-y-2 text-xs text-white/75">
+            <li>API 5L / API 600 / API 6D</li>
+            <li>ASME B16.5 / B16.9 / B16.34</li>
+            <li>ASTM A106 / A312 / A193</li>
+            <li>EN 10204 3.1 &amp; 3.2 MTC</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+        <p>&copy; 2026 Wellworks. All rights reserved.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-2.5 py-1 rounded border border-white/20 text-[10px] font-bold uppercase tracking-wider text-white/80">API Certified</span>
+          <span class="px-2.5 py-1 rounded border border-white/20 text-[10px] font-bold uppercase tracking-wider text-white/80">ASME</span>
+          <span class="px-2.5 py-1 rounded border border-white/20 text-[10px] font-bold uppercase tracking-wider text-white/80">ISO Compliant</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" type="button" aria-label="Back to top" class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-coral hover:bg-coral-hover text-white shadow-lg flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-300">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+  </button>
+
+  <script>
+    (function () {
+      var nav = document.getElementById('mainNav');
+      var mobileBtn = document.getElementById('mobileMenuBtn');
+      var mobileMenu = document.getElementById('mobileMenu');
+      var prodBtn = document.getElementById('mobileProductsBtn');
+      var prodPanel = document.getElementById('mobileProductsPanel');
+      var prodChevron = document.getElementById('mobileProductsChevron');
+      var backToTop = document.getElementById('backToTop');
+
+      window.addEventListener('scroll', function () {
+        nav.classList.toggle('shadow-lg', window.scrollY > 30);
+        if (backToTop) {
+          var show = window.scrollY > 400;
+          backToTop.classList.toggle('opacity-0', !show);
+          backToTop.classList.toggle('pointer-events-none', !show);
+          backToTop.classList.toggle('translate-y-3', !show);
+        }
+      });
+
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function () {
+          var open = mobileMenu.classList.toggle('hidden');
+          mobileBtn.setAttribute('aria-expanded', String(!open));
+        });
+      }
+
+      if (prodBtn && prodPanel) {
+        prodBtn.addEventListener('click', function () {
+          var isHidden = prodPanel.classList.toggle('hidden');
+          if (prodChevron) prodChevron.classList.toggle('rotate-180', !isHidden);
+        });
+      }
+
+      if (backToTop) {
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      var revealEls = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach(function (el) { io.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>
