@@ -338,7 +338,7 @@
 
         <a href="#industries" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Industries</a>
         <a href="services.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Services</a>
-        <a href="#insights" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Insights</a>
+        <a href="blog.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Insights</a>
         <a href="contact.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Contact</a>
       </nav>
 
@@ -372,7 +372,7 @@
         </div>
         <a href="#industries" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Industries</a>
         <a href="services.html" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Services</a>
-        <a href="#insights" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Insights</a>
+        <a href="blog.html" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Insights</a>
         <a href="contact.html" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Contact</a>
         <div class="pt-3 flex flex-col gap-2">
           <a href="contact.html" class="mobile-nav-link text-center px-4 py-3 rounded bg-coral text-white text-[14px] leading-[26px] font-bold uppercase tracking-wider">Request Free Quote</a>
@@ -900,9 +900,12 @@
             Practical guides on material selection, pressure ratings, and pipeline compliance.
           </p>
         </div>
+        <a href="blog.html" class="inline-flex items-center gap-2 px-6 py-3.5 rounded border-2 border-navy text-navy hover:bg-navy hover:text-white text-[14px] leading-[26px] font-bold uppercase tracking-wider transition shrink-0">
+          View All Articles &rarr;
+        </a>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+      <div id="homeBlogGrid" class="grid grid-cols-1 md:grid-cols-3 gap-7">
         <a href="contact.html" class="bg-white rounded-xl overflow-hidden border border-surface shadow-card hover:shadow-card-hover transition-all duration-200 flex flex-col group">
           <div class="aspect-video overflow-hidden bg-navy">
             <img src="assets/images/wellworks-insight-1.jpg" alt="Seamless steel pipe inspection" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy" />
@@ -1001,7 +1004,7 @@
             <li><a href="about.html" class="hover:text-coral transition">About Wellworks</a></li>
             <li><a href="services.html" class="hover:text-coral transition">Our Services</a></li>
             <li><a href="#industries" class="hover:text-coral transition">Industries Served</a></li>
-            <li><a href="#insights" class="hover:text-coral transition">Technical Briefs</a></li>
+            <li><a href="blog.html" class="hover:text-coral transition">Technical Briefs</a></li>
             <li><a href="contact.html" class="hover:text-coral transition">Request a Quote</a></li>
           </ul>
         </div>
@@ -1178,6 +1181,23 @@
           newsletterForm.reset();
         });
       }
+    })();
+  </script>
+  <script src="assets/js/writepost.js"></script>
+  <script>
+    (function () {
+      var grid = document.getElementById('homeBlogGrid');
+      if (!grid || !window.WritePostClient) return;
+      window.WritePostClient.fetchPosts(1, 3)
+        .then(function (data) {
+          var blogs = (data && data.blogs) ? data.blogs : [];
+          if (blogs.length) {
+            grid.innerHTML = blogs.map(window.WritePostClient.renderBlogCard).join('');
+          }
+        })
+        .catch(function () {
+          // Keep static fallback cards if offline or CORS blocked
+        });
     })();
   </script>
 </body>

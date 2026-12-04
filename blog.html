@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insights &amp; Technical Briefs | Wellworks</title>
+  <meta name="description" content="Procurement guides, engineering briefs, and industry updates from Wellworks." />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600;1,700&family=Sen:wght@400;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#082471', dark: '#051647', light: '#314989' },
+            coral: { DEFAULT: '#F96156', hover: '#E04C41', soft: '#FFF0EE' },
+            ink: '#333344',
+            muted: '#6B7280',
+            surface: { DEFAULT: '#ECECF2', light: '#F7F7FA' },
+          },
+          fontFamily: {
+            sans: ['Sen', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          boxShadow: {
+            card: '0 10px 35px -5px rgba(8, 36, 113, 0.08)',
+            'card-hover': '0 20px 45px -10px rgba(8, 36, 113, 0.16)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body { font-family: 'Sen', sans-serif; font-size: 14px; line-height: 26px; font-weight: 400; color: #333344; }
+    .font-italic-accent, h1 em, h2 em, h3 em, h4 em { font-family: 'Playfair Display', serif; font-style: italic; }
+    .hero-grid-bg {
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 56px 56px;
+    }
+    .mega-parent:hover .mega-dropdown,
+    .mega-parent:focus-within .mega-dropdown {
+      opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto;
+    }
+  </style>
+</head>
+<body class="bg-white text-ink antialiased overflow-x-hidden">
+
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-navy-dark text-white text-xs py-2 sm:py-2.5 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2">
+      <div class="hidden sm:flex flex-wrap items-center gap-x-5 gap-y-1 text-white/85">
+        <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-coral"></span>Nationwide &amp; Regional Dispatch</span>
+        <span class="hidden sm:inline text-white/30">|</span>
+        <span>API, ASME &amp; ISO Compliant Inventory</span>
+        <span class="hidden md:inline text-white/30">|</span>
+        <span class="hidden md:inline">Rapid Turnaround Fulfillment</span>
+      </div>
+      <div class="flex items-center justify-between sm:justify-end gap-4 w-full sm:w-auto">
+        <a href="mailto:sales@wellworks.example" class="hidden sm:inline-flex items-center gap-1.5 text-white/85 hover:text-coral transition">sales@wellworks.example</a>
+        <a href="tel:+917247888630" class="font-bold text-white hover:text-coral transition">+91-7247888630</a>
+        <a href="contact.html" class="text-coral font-bold uppercase tracking-wider hover:underline">Request Quote &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="mainNav" class="sticky top-0 z-50 bg-[#0C2245] border-b border-white/10 transition-shadow duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex items-center shrink-0" aria-label="Wellworks Home">
+        <img src="assets/images/logo.png" alt="Wellworks" class="h-11 sm:h-12 w-auto object-contain" />
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Main navigation">
+        <a href="index.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Home</a>
+        <a href="about.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">About Us</a>
+        <a href="index.html#products" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Products</a>
+        <a href="index.html#industries" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Industries</a>
+        <a href="services.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Services</a>
+        <a href="blog.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-coral transition">Insights</a>
+        <a href="contact.html" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-white/90 hover:text-coral transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="hidden sm:inline-flex items-center gap-2 px-6 py-3 rounded bg-coral hover:bg-coral-hover text-white text-[14px] leading-[26px] font-bold uppercase tracking-wider transition shadow-sm">Get Quote</a>
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded border border-white/20 text-white hover:border-coral hover:text-coral transition" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden bg-[#0C2245] border-t border-white/10">
+      <div class="px-4 py-4 space-y-1">
+        <a href="index.html" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Home</a>
+        <a href="about.html" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">About Us</a>
+        <a href="index.html#products" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Products</a>
+        <a href="services.html" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Services</a>
+        <a href="blog.html" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-coral bg-white/5">Insights</a>
+        <a href="contact.html" class="block px-3 py-2.5 rounded text-sm font-bold uppercase tracking-wider text-white/90 hover:bg-white/5">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="relative bg-navy text-white py-20 lg:py-24 overflow-hidden">
+    <div class="absolute inset-0 hero-grid-bg pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="inline-flex items-center gap-3 mb-4">
+        <span class="w-10 h-0.5 bg-coral"></span>
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-coral">Technical Briefs</span>
+      </div>
+      <h1 class="text-[36px] sm:text-[48px] lg:text-[63px] font-bold leading-[1.08] max-w-4xl">
+        Engineering &amp; <span class="font-italic-accent font-semibold text-coral">Procurement</span> Insights
+      </h1>
+      <p class="mt-5 text-white/80 text-base sm:text-lg max-w-2xl leading-relaxed">
+        Specification guides, material standards, and field procurement best practices for energy and industrial projects.
+      </p>
+    </div>
+  </section>
+
+  <!-- BLOG GRID -->
+  <section class="py-20 lg:py-24 bg-surface-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div id="blogGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Loading skeleton -->
+        <div class="bg-white rounded-xl overflow-hidden border border-surface p-6 animate-pulse">
+          <div class="aspect-video bg-surface rounded-lg mb-5"></div>
+          <div class="h-3 w-20 bg-surface rounded mb-3"></div>
+          <div class="h-5 w-4/5 bg-surface rounded mb-2"></div>
+          <div class="h-4 w-full bg-surface rounded"></div>
+        </div>
+        <div class="bg-white rounded-xl overflow-hidden border border-surface p-6 animate-pulse hidden md:block">
+          <div class="aspect-video bg-surface rounded-lg mb-5"></div>
+          <div class="h-3 w-20 bg-surface rounded mb-3"></div>
+          <div class="h-5 w-4/5 bg-surface rounded mb-2"></div>
+          <div class="h-4 w-full bg-surface rounded"></div>
+        </div>
+        <div class="bg-white rounded-xl overflow-hidden border border-surface p-6 animate-pulse hidden lg:block">
+          <div class="aspect-video bg-surface rounded-lg mb-5"></div>
+          <div class="h-3 w-20 bg-surface rounded mb-3"></div>
+          <div class="h-5 w-4/5 bg-surface rounded mb-2"></div>
+          <div class="h-4 w-full bg-surface rounded"></div>
+        </div>
+      </div>
+
+      <div id="blogPagination" class="mt-14 flex items-center justify-center gap-3 hidden"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0C2245] text-white pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 pb-12 border-b border-white/15">
+        <div class="col-span-2 md:col-span-1">
+          <a href="index.html" class="inline-flex items-center" aria-label="Wellworks Home">
+            <img src="assets/images/logo.png" alt="Wellworks" class="h-11 w-auto object-contain" />
+          </a>
+          <p class="mt-3 text-sm text-white/70 leading-relaxed">
+            Industrial B2B &amp; B2C supplier of certified line pipes, forged flanges, process valves, and pipeline fittings for critical energy infrastructure.
+          </p>
+          <ul class="mt-5 space-y-1.5 text-xs text-white/75">
+            <li><a href="tel:+917247888630" class="hover:text-coral transition">+91-7247888630</a></li>
+            <li><a href="mailto:sales@wellworks.example" class="hover:text-coral transition">sales@wellworks.example</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-[0.2em] pb-3 mb-4 border-b border-white/15">Products</h4>
+          <ul class="space-y-2.5 text-sm text-white/75">
+            <li><a href="line-pipes.html" class="hover:text-coral transition">Line Pipes</a></li>
+            <li><a href="forged-flanges.html" class="hover:text-coral transition">Forged Flanges</a></li>
+            <li><a href="process-valves.html" class="hover:text-coral transition">Process Valves</a></li>
+            <li><a href="butt-weld-fittings.html" class="hover:text-coral transition">Butt-Weld Fittings</a></li>
+            <li><a href="process-equipment.html" class="hover:text-coral transition">Process Equipment</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-[0.2em] pb-3 mb-4 border-b border-white/15">Company</h4>
+          <ul class="space-y-2.5 text-sm text-white/75">
+            <li><a href="about.html" class="hover:text-coral transition">About Wellworks</a></li>
+            <li><a href="services.html" class="hover:text-coral transition">Our Services</a></li>
+            <li><a href="index.html#industries" class="hover:text-coral transition">Industries Served</a></li>
+            <li><a href="blog.html" class="hover:text-coral transition">Technical Briefs</a></li>
+            <li><a href="contact.html" class="hover:text-coral transition">Request a Quote</a></li>
+          </ul>
+        </div>
+        <div class="col-span-2 md:col-span-1 grid grid-cols-2 md:block gap-8 sm:gap-10">
+          <div>
+            <h4 class="text-xs font-extrabold uppercase tracking-[0.2em] pb-3 mb-4 border-b border-white/15">Connect With Us</h4>
+            <a href="https://wa.me/917247888630?text=Hi%20Wellworks%2C%20I%20need%20a%20quote%20for%20pipes%2Fvalves." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#25D366] hover:bg-[#1ebe5d] text-navy-dark text-xs font-extrabold uppercase tracking-wider transition">WhatsApp Us Now</a>
+          </div>
+          <div>
+            <h4 class="text-xs font-extrabold uppercase tracking-[0.2em] pb-3 mt-0 md:mt-8 mb-4 border-b border-white/15">Standards</h4>
+            <ul class="space-y-2 text-xs text-white/75">
+              <li>API 5L / API 600 / API 6D</li>
+              <li>ASME B16.5 / B16.9 / B16.34</li>
+              <li>EN 10204 3.1 &amp; 3.2 MTC</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+        <p>&copy; 2026 Wellworks. All rights reserved.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-2.5 py-1 rounded border border-white/20 text-[10px] font-bold uppercase tracking-wider text-white/80">API Certified</span>
+          <span class="px-2.5 py-1 rounded border border-white/20 text-[10px] font-bold uppercase tracking-wider text-white/80">ASME</span>
+          <span class="px-2.5 py-1 rounded border border-white/20 text-[10px] font-bold uppercase tracking-wider text-white/80">ISO Compliant</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/writepost.js"></script>
+  <script>
+    (function () {
+      var nav = document.getElementById('mainNav');
+      var mobileBtn = document.getElementById('mobileMenuBtn');
+      var mobileMenu = document.getElementById('mobileMenu');
+      window.addEventListener('scroll', function () {
+        nav.classList.toggle('shadow-lg', window.scrollY > 30);
+      }, { passive: true });
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.classList.toggle('hidden');
+          mobileBtn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+        });
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var currentPage = parseInt(params.get('page') || '1', 10) || 1;
+      var grid = document.getElementById('blogGrid');
+      var pagination = document.getElementById('blogPagination');
+
+      function loadPage(page) {
+        window.WritePostClient.fetchPosts(page, 12)
+          .then(function (data) {
+            var blogs = (data && data.blogs) ? data.blogs : [];
+            if (!blogs.length) {
+              grid.innerHTML = '<div class="col-span-full bg-white rounded-xl p-10 text-center border border-surface"><p class="text-base font-bold text-navy">No published articles yet.</p><p class="mt-2 text-sm text-muted">Check back soon for technical briefs and procurement guides.</p></div>';
+              return;
+            }
+            grid.innerHTML = blogs.map(window.WritePostClient.renderBlogCard).join('');
+
+            var meta = data.meta || {};
+            if (meta.last_page && meta.last_page > 1) {
+              var btns = [];
+              if (meta.current_page > 1) {
+                btns.push('<a href="?page=' + (meta.current_page - 1) + '" class="px-4 py-2 rounded border border-navy text-navy hover:bg-navy hover:text-white text-xs font-bold uppercase tracking-wider transition">&larr; Previous</a>');
+              }
+              btns.push('<span class="text-xs font-bold uppercase tracking-wider text-muted px-3">Page ' + meta.current_page + ' of ' + meta.last_page + '</span>');
+              if (meta.current_page < meta.last_page) {
+                btns.push('<a href="?page=' + (meta.current_page + 1) + '" class="px-4 py-2 rounded border border-navy text-navy hover:bg-navy hover:text-white text-xs font-bold uppercase tracking-wider transition">Next &rarr;</a>');
+              }
+              pagination.innerHTML = btns.join('');
+              pagination.classList.remove('hidden');
+            }
+          })
+          .catch(function () {
+            grid.innerHTML = '<div class="col-span-full bg-white rounded-xl p-10 text-center border border-surface"><p class="text-base font-bold text-navy">Unable to load articles right now.</p><p class="mt-2 text-sm text-muted">Please try again shortly or <a href="contact.html" class="text-coral font-bold underline">contact our team</a>.</p></div>';
+          });
+      }
+
+      loadPage(currentPage);
+    })();
+  </script>
+</body>
+</html>
