@@ -25,13 +25,10 @@
     });
   }
 
-  function fetchJson(url) {
+  function fetchJson(url, headers) {
     return fetch(url, {
       method: 'GET',
-      headers: {
-        'X-API-KEY': API_KEY,
-        'Accept': 'application/json'
-      }
+      headers: headers || { 'Accept': 'application/json' }
     }).then(function (res) {
       if (!res.ok) {
         var err = new Error('WritePost API error: ' + res.status);
@@ -42,14 +39,29 @@
     });
   }
 
+  function fetchWithProxyFallback(proxyUrl, directUrl) {
+    return fetchJson(proxyUrl, { 'Accept': 'application/json' }).catch(function () {
+      return fetchJson(directUrl, {
+        'X-API-KEY': API_KEY,
+        'Accept': 'application/json'
+      });
+    });
+  }
+
   function fetchPosts(page, perPage) {
     var p = page || 1;
     var pp = perPage || 12;
-    return fetchJson(API_BASE + '?page=' + encodeURIComponent(p) + '&per_page=' + encodeURIComponent(pp));
+    return fetchWithProxyFallback(
+      'api/blogs.php?page=' + encodeURIComponent(p) + '&per_page=' + encodeURIComponent(pp),
+      API_BASE + '?page=' + encodeURIComponent(p) + '&per_page=' + encodeURIComponent(pp)
+    );
   }
 
   function fetchPostBySlug(slug) {
-    return fetchJson(API_BASE + '/' + encodeURIComponent(slug));
+    return fetchWithProxyFallback(
+      'api/blogs.php?slug=' + encodeURIComponent(slug),
+      API_BASE + '/' + encodeURIComponent(slug)
+    );
   }
 
   function renderBlogCard(blog) {
