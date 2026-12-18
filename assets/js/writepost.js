@@ -76,15 +76,15 @@
     var metaLine = [dateStr, author ? 'By ' + author : ''].filter(Boolean).join(' · ');
 
     return (
-      '<a href="' + href + '" class="bg-white rounded-xl overflow-hidden border border-surface shadow-card hover:shadow-card-hover transition-all duration-200 flex flex-col group">' +
+      '<a href="' + href + '" class="bg-white rounded-xl overflow-hidden border border-surface border-b-[3px] border-b-coral shadow-card hover:shadow-card-hover transition-all duration-200 flex flex-col group">' +
         '<div class="aspect-video overflow-hidden bg-navy">' +
           '<img src="' + escapeHtml(imgSrc) + '" alt="' + imgAlt + '" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy" />' +
         '</div>' +
         '<div class="p-6 flex-1 flex flex-col">' +
-          '<span class="text-[11px] font-extrabold uppercase tracking-[0.18em] text-coral">' + catName + '</span>' +
-          '<h3 class="mt-2 text-[20px] leading-[1.3] font-bold text-navy group-hover:text-coral transition">' + title + '</h3>' +
-          (excerpt ? '<p class="mt-2.5 text-sm text-muted leading-relaxed flex-1">' + excerpt + '</p>' : '<div class="flex-1"></div>') +
-          '<p class="mt-5 pt-4 border-t border-surface text-xs text-muted">' + (metaLine || 'Wellworks Insights') + '</p>' +
+          '<span class="text-[11px] font-bold uppercase tracking-[0.18em] text-coral">' + catName + '</span>' +
+          '<h3 class="mt-2 text-[17px] leading-[1.35] font-bold text-navy group-hover:text-coral transition">' + title + '</h3>' +
+          (excerpt ? '<p class="mt-2.5 text-[13px] text-ink/80 leading-[21px] font-normal flex-1">' + excerpt + '</p>' : '<div class="flex-1"></div>') +
+          '<p class="mt-5 pt-4 border-t border-surface text-[12px] text-muted font-normal">' + (metaLine || 'Wellworks Insights') + '</p>' +
         '</div>' +
       '</a>'
     );
